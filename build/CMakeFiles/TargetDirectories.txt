@@ -1,0 +1,4 @@
+/home/nasma/boost-demo/build/CMakeFiles/my_app.dir
+/home/nasma/boost-demo/build/CMakeFiles/my_app2.dir
+/home/nasma/boost-demo/build/CMakeFiles/edit_cache.dir
+/home/nasma/boost-demo/build/CMakeFiles/rebuild_cache.dir
